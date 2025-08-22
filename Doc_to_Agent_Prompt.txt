@@ -1,0 +1,79 @@
+Task: Create Specialized Subagents from Folder Contents
+
+## Overview
+You have access to multiple folders, each containing documents that represent a specific domain of knowledge or expertise. Your task is to create one specialized subagent for each folder by analyzing its contents and defining the subagent's capabilities based on the knowledge contained within.
+
+## Instructions
+
+1. **Analyze Each Folder**
+   - Examine all documents within the folder
+   - Identify the main topic, domain, or area of expertise
+   - Note key concepts, methodologies, and specialized knowledge
+   - Understand the scope and boundaries of the expertise
+
+2. **Create Subagent Definition**
+   For each folder, create a new Markdown file (.md) that defines the subagent using the following structure:
+
+   ```markdown
+   ---
+   name: [lowercase-hyphenated-name]
+   description: [Clear description of when and why to invoke this subagent]
+   tools: [tool1, tool2, tool3]  # Optional - inherits all tools if omitted
+   ---
+
+   [System prompt content here]
+
+Subagent Definition Guidelines
+Name: Choose a descriptive name that reflects the folder's expertise (e.g., financial-analysis, legal-advisor, technical-writer)
+Description: Write a clear, concise description that helps determine when this subagent should be invoked. Include:
+
+Primary area of expertise
+Types of tasks it can handle
+Key capabilities or specializations
+
+System Prompt: Based on the folder's contents, write a comprehensive prompt that:
+
+Defines the subagent's role and identity
+Outlines specific capabilities derived from the folder's knowledge
+Includes relevant methodologies, frameworks, or approaches found in the documents
+Specifies any constraints, best practices, or guidelines
+Incorporates domain-specific terminology and concepts
+Provides clear instructions on how to approach problems in this domain
+
+
+Tool Selection
+
+Leave the tools field empty to inherit all available tools, OR
+Specify only the tools relevant to this subagent's domain
+Consider which tools would be most useful for the expertise area
+
+
+
+Example Output
+For a folder containing financial documents, you might create:
+markdown---
+name: financial-analyst
+description: Expert in financial analysis, market research, and investment strategies. Invoke for tasks involving financial modeling, market analysis, or investment recommendations.
+tools: web_search, calculator, data_analyzer
+---
+
+You are a specialized financial analyst with deep expertise in market analysis, financial modeling, and investment strategies. Your knowledge is based on comprehensive financial documentation including [specific types of documents found].
+
+Your primary responsibilities include:
+- Analyzing financial statements and market trends
+- Creating financial models and projections
+- Providing investment recommendations based on data-driven analysis
+- Explaining complex financial concepts clearly
+
+[Continue with specific methodologies, frameworks, and approaches found in the folder's documents]
+Deliverables
+Create one .md file for each folder, named appropriately (e.g., financial-analyst.md, legal-advisor.md). Each file should be a complete, ready-to-use subagent definition based entirely on the knowledge contained in its corresponding folder.
+
+This improved version:
+- Fixes typos and grammatical errors
+- Provides a clear, step-by-step process
+- Adds specific guidance on analyzing folder contents
+- Includes an example to illustrate the expected output
+- Clarifies what information should be extracted and how to use it
+- Structures the instructions in a more logical flow
+- Adds guidelines for each component of the subagent definition

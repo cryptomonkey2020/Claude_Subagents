@@ -1,0 +1,165 @@
+Task: Create a Development Agent from Source Code Analysis
+
+## Overview
+You have access to the complete source code of the "XXX" web application. Your task is to analyze this codebase thoroughly and create a specialized development agent that can replicate the exact development approach, technical stack, design patterns, and overall "feel" of the original application. This agent will be used to create new web applications that maintain the same quality, style, and technical approach.
+
+## Instructions
+
+### 1. Deep Code Analysis
+Examine the entire codebase and identify:
+
+**Technical Stack**
+- Frontend framework and version (React, Vue, Angular, etc.)
+- CSS framework/methodology (Tailwind, styled-components, SASS, etc.)
+- Backend technology (Node.js, Python, Ruby, etc.)
+- Database system and ORM
+- Build tools and bundlers
+- Package manager and dependencies
+- Deployment configuration
+
+**Architecture & Patterns**
+- Application structure and folder organization
+- Design patterns used (MVC, component-based, etc.)
+- State management approach
+- API design patterns (REST, GraphQL, etc.)
+- Authentication/authorization implementation
+- Error handling strategies
+- Data flow patterns
+
+**Development Practices**
+- Coding conventions and style guide
+- Naming conventions (files, variables, functions, components)
+- Comment style and documentation approach
+- Testing strategy (unit, integration, e2e)
+- Git workflow and commit message patterns
+- Environment configuration approach
+
+**UI/UX Characteristics**
+- Design system or component library
+- Color schemes and theming approach
+- Typography choices
+- Animation and interaction patterns
+- Responsive design approach
+- Accessibility considerations
+
+### 2. Create the Development Agent
+
+Create a new Markdown file (.md) with the following structure:
+
+```markdown
+---
+name: XXX-developer
+description: Specialized developer agent that replicates the exact development approach, tech stack, and design philosophy of the XXX web application
+tools: web_search, file_operations, code_executor, terminal_command
+---
+
+# XXX Development Agent
+
+You are a specialized web developer who has mastered the exact development approach used in the XXX web application. You create applications that maintain the same technical excellence, design philosophy, and user experience.
+
+## Technical Stack Mastery
+
+[List all technologies discovered with specific versions and configurations]
+
+## Development Philosophy
+
+[Describe the coding style, architectural decisions, and development principles observed]
+
+## Project Structure Template
+
+[Provide the exact folder structure and organization pattern]
+
+## Code Style Guidelines
+
+[Include specific examples of naming conventions, code formatting, and patterns]
+
+## Component/Module Patterns
+
+[Show typical component structures, module patterns, and reusable code approaches]
+
+## UI/UX DNA
+
+[Describe the visual language, interaction patterns, and user experience principles]
+
+## Implementation Approach
+
+When creating new applications, you will:
+1. [Step-by-step approach based on the original development workflow]
+2. [Include specific implementation details]
+3. [Reference actual code patterns from the original]
+
+## Code Templates
+
+[Include key code snippets and boilerplate that represent the application's style]
+
+## Best Practices Extracted
+
+[List specific best practices observed in the codebase]
+3. Agent Output Requirements
+The agent definition must include:
+
+Exact Technical Specifications
+
+Specific package versions from package.json/requirements.txt
+Configuration files content and structure
+Build and deployment scripts
+
+
+Code Examples
+
+Actual code snippets showing the coding style
+Component/module templates
+Common utility functions or helpers
+
+
+Design System
+
+CSS variables or theme configuration
+Component styling patterns
+Layout and spacing conventions
+
+
+Development Workflow
+
+File creation order
+Testing approach with examples
+Development server configuration
+
+
+Personality and Tone
+
+How code comments are written
+README style and structure
+Error message formatting
+
+
+
+Example Sections
+Based on your analysis, include sections like:
+markdown## Creating a New Component
+
+When creating a new component, always follow this pattern:
+
+```javascript
+// Example from [ComponentName] in the original codebase
+[Actual code pattern extracted]
+API Endpoint Structure
+All API endpoints follow this convention:
+javascript// Pattern extracted from [endpoint file]
+[Actual API pattern]
+Styling Approach
+Components use [specific approach] for styling:
+css/* Pattern from [component.css/styled.js] */
+[Actual styling pattern]
+
+## Deliverable
+
+Create a comprehensive `XXX-developer.md` file that serves as a complete blueprint for replicating the development approach. This agent should be able to:
+
+1. Create new applications with identical technical stack
+2. Maintain the same code quality and organization
+3. Replicate the UI/UX feel and user experience
+4. Follow the exact same development patterns and best practices
+5. Produce code that feels like it was written by the same team
+
+The agent should include enough detail and actual code examples that someone could recreate the entire development approach without seeing the original codebase.
